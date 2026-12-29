@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500">
+  <rect width="1500" height="500" fill="#0c0c0e"/>
+  <defs>
+    <radialGradient id="emberGlow" cx="85%" cy="80%" r="65%">
+      <stop offset="0%" stop-color="#ff7a2f" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#ff7a2f" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#ff7a2f" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="wm-t"><rect x="-20" y="-20" width="1600" height="212"/></clipPath>
+    <clipPath id="wm-b"><rect x="-20" y="208" width="1600" height="212"/></clipPath>
+    <g id="pwner-wordmark" fill="#e8e8ec">
+      <g transform="translate(7,0)" clip-path="url(#wm-t)">
+        <path fill-rule="evenodd" d="M0 0H280V240H88V400H0ZM88 88H192V152H88Z"/>
+        <path d="M320 0H380L430 400H370ZM370 400L430 0H490L430 400ZM430 0H490L550 400H490ZM490 400L540 0H600L550 400Z"/>
+        <path d="M640 0H728L832 200V0H920V400H832L728 200V400H640Z"/>
+        <path d="M960 0H1240V88H1048V152H1192V240H1048V312H1240V400H960Z"/>
+        <path fill-rule="evenodd" d="M1280 0H1560V240H1368V400H1280ZM1368 88H1472V152H1368ZM1448 240H1536L1560 400H1476Z"/>
+      </g>
+      <g transform="translate(-7,0)" clip-path="url(#wm-b)">
+        <path fill-rule="evenodd" d="M0 0H280V240H88V400H0ZM88 88H192V152H88Z"/>
+        <path d="M320 0H380L430 400H370ZM370 400L430 0H490L430 400ZM430 0H490L550 400H490ZM490 400L540 0H600L550 400Z"/>
+        <path d="M640 0H728L832 200V0H920V400H832L728 200V400H640Z"/>
+        <path d="M960 0H1240V88H1048V152H1192V240H1048V312H1240V400H960Z"/>
+        <path fill-rule="evenodd" d="M1280 0H1560V240H1368V400H1280ZM1368 88H1472V152H1368ZM1448 240H1536L1560 400H1476Z"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="1500" height="500" fill="url(#emberGlow)"/>
+  <g transform="translate(80,64) scale(0.62)"><use href="#pwner-wordmark"/></g>
+  <text x="80" y="392" font-family="'Inter Tight', sans-serif" font-size="54" font-weight="800" letter-spacing="-0.03em" fill="#e8e8ec">NO ACCOUNT.<tspan fill="#ff7a2f"> NO TRACE.</tspan></text>
+  <text x="80" y="436" font-family="'JetBrains Mono', monospace" font-size="18" letter-spacing="0.04em" fill="#e8e8ec" fill-opacity="0.55">SEE EVERYTHING. SEND ANYTHING.</text>
+  <text x="1420" y="436" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" letter-spacing="0.18em" fill="#e8e8ec" fill-opacity="0.40">RUST · SINGLE BINARY · pwner.io</text>
+</svg>

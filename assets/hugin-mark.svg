@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <!-- HUGIN Sliced Monogram Favicon -->
-  <g fill="#ff7a2f">
-    <!-- Top Half of the H (Slices flat right above the midplane) -->
-    <path d="M 0 0 L 10 0 L 10 15 L 22 15 L 22 0 L 32 0 L 32 15 L 0 15 Z" />
-    <!-- Bottom Half of the H (Resumes directly below the 2px midplane slice gap) -->
-    <path d="M 0 17 L 32 17 L 32 32 L 22 32 L 22 17 L 10 17 L 10 32 L 0 32 Z" />
-  </g>
-</svg>
