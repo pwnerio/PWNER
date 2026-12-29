@@ -20,13 +20,13 @@ jobs:
       # so the workflow faithfully propagated wrong numbers into the README.
       # A file in this repo can drift; the deployed binary cannot.
       #
-      # Cloudflare in front of pwner.io answers 403 to default script UAs, so a
+      # Cloudflare in front of hugin.nu answers 403 to default script UAs, so a
       # browser User-Agent is required. --retry covers a transient edge blip.
       - name: Fetch live metrics
         run: |
           curl -fsSL --retry 3 --retry-delay 5 \
             -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36" \
-            https://pwner.io/api/metrics -o /tmp/metrics.json
+            https://hugin.nu/api/metrics -o /tmp/metrics.json
           cat /tmp/metrics.json
           ACTIVE=$(jq -r '.active_checks' /tmp/metrics.json)
           PASSIVE=$(jq -r '.passive_checks' /tmp/metrics.json)
