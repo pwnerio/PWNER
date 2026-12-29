@@ -1,18 +1,17 @@
 name: Bug Report
-description: Report a bug in Hugin
+description: Report a bug in PWNER
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Reproduce on the latest release before filing. The exact version and the
-        steps are what make a bug fixable.
+        Thanks for reporting a bug. Please fill out the form below so we can investigate.
 
   - type: input
     id: version
     attributes:
-      label: Hugin Version
-      description: "Run `hugin --version` or check Settings > About"
+      label: PWNER Version
+      description: "Run `pwner --version` or check Settings > About"
       placeholder: "0.1.0"
     validations:
       required: true
@@ -55,7 +54,7 @@ body:
       label: Steps to Reproduce
       description: How can we reproduce this?
       placeholder: |
-        1. Open Hugin
+        1. Open PWNER
         2. Navigate to...
         3. Click on...
         4. See error

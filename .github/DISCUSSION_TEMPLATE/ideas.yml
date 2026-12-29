@@ -4,12 +4,12 @@ body:
   - type: markdown
     attributes:
       value: |
-        Rough ideas are fine here. Describe the hunt where something got in your way.
+        Share an idea or concept for PWNER. This is less formal than a feature request — just spark a conversation.
 
   - type: textarea
     id: idea
     attributes:
       label: What's the idea?
-      placeholder: "What if Hugin could..."
+      placeholder: "What if PWNER could..."
     validations:
       required: true

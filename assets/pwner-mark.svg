@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="12" fill="#0c0c0e"/>
+  <defs>
+    <clipPath id="pwner-mark-t"><rect x="-20" y="-20" width="360" height="212"/></clipPath>
+    <clipPath id="pwner-mark-b"><rect x="-20" y="208" width="360" height="212"/></clipPath>
+  </defs>
+  <g fill="#e8e8ec">
+    <g transform="translate(18.10,10) scale(0.11) translate(14,0)">
+      <path d="M0 0H280V240H88V400H0ZM88 88H192V152H88Z" fill-rule="evenodd" clip-path="url(#pwner-mark-t)"/>
+    </g>
+    <g transform="translate(18.10,10) scale(0.11) translate(-14,0)">
+      <path d="M0 0H280V240H88V400H0ZM88 88H192V152H88Z" fill-rule="evenodd" clip-path="url(#pwner-mark-b)"/>
+    </g>
+  </g>
+</svg>

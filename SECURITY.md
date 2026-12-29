@@ -1,28 +1,29 @@
 # Security Policy
 
-## Reporting a vulnerability
+## Reporting Vulnerabilities
 
-Do not open a public issue. Report it privately instead:
+If you find a security vulnerability in PWNER, **do not open a public issue**.
 
-1. **Email:** security@hugin.nu
+Instead, report it responsibly:
+
+1. **Email:** security@pwner.io
 2. **Subject:** `[SECURITY] Brief description`
 3. **Include:** version, platform, steps to reproduce, impact assessment
 
-We acknowledge within 48 hours and aim to patch critical issues within 7 days.
+We will acknowledge within 48 hours and aim to patch critical issues within 7 days.
 
 ## Scope
 
-- Hugin desktop application (all platforms)
-- hugin.nu website and API
-- License and payment infrastructure
+- PWNER desktop application (all platforms)
+- pwner.io website and API
+- License/payment infrastructure
 
-## Out of scope
+## Out of Scope
 
-- Vulnerabilities in targets you are testing with Hugin
+- Vulnerabilities in targets you are testing with PWNER
 - Social engineering attacks
-- Denial of service against hugin.nu
+- Denial of service against pwner.io
 
 ## Recognition
 
-We credit researchers who report a valid vulnerability unless you ask to stay
-anonymous.
+We credit researchers who report valid vulnerabilities (unless you prefer to remain anonymous).

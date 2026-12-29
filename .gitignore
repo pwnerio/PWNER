@@ -1,5 +1,5 @@
 # This is a community hub repo — no source code lives here.
-# Hugin source code is at https://hugin.nu
+# PWNER source code is not hosted on GitHub.
 *.rs
 *.toml
 *.lock

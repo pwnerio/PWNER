@@ -1,25 +1,25 @@
 <p align="center">
-  <img src="assets/og-card.png" alt="Hugin, a power tool for web security testing" width="100%">
+  <img src="assets/social/pwner-social-card.png" alt="PWNER — a power tool for web security testing" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://hugin.nu">Website</a> &middot;
-  <a href="https://hugin.nu/download">Download</a> &middot;
-  <a href="https://docs.hugin.nu/docs/">Documentation</a> &middot;
-  <a href="https://hugin.nu/pricing">Pricing</a>
+  <a href="https://pwner.io">Website</a> &middot;
+  <a href="https://pwner.io/download">Download</a> &middot;
+  <a href="https://docs.pwner.io/">Documentation</a> &middot;
+  <a href="https://pwner.io/pricing">Pricing</a>
 </p>
 
-<img src="assets/dashboard.webp" alt="Hugin's HTTP History view: captured flows with status, host, method, path, response size and timing" width="100%">
+<img src="assets/http-history.webp" alt="PWNER's HTTP History view: captured flows with status, host, method, path, response size and timing" width="100%">
 
-## What is Hugin?
+## What is PWNER?
 
-Hugin sits between your browser and a target. It captures every request and
+PWNER sits between your browser and a target. It captures every request and
 response, lets you change them on the way through, scans the traffic for
 vulnerabilities, and replays or fuzzes anything you captured. It runs from one
 Rust binary on your machine; there is no account to create and no cloud
 service in the path.
 
-The codebase is about 1.9 million lines of Rust across 40 crates. Here is what
+The codebase is about 1.9 million lines of Rust across 45 crates. Here is what
 that gives you on a test.
 
 ## Tools
@@ -57,10 +57,10 @@ Reads traffic without sending anything and flags missing security headers,
 cleartext passwords, session tokens and other secrets in URLs, reflected input,
 Referer leaks and ViewState problems.
 
-### AI agent (177 MCP tools)
+### AI agent (144 MCP tools)
 
 Connect opencode, Codex, Cursor or any MCP-compatible client and give the agent
-Hugin's tools: capture and flow analysis, scanner control, findings triage, OOB
+PWNER's tools: capture and flow analysis, scanner control, findings triage, OOB
 polling, the vault, BAC matrix testing, fingerprinting and crawling. The agent
 runs in the same process, so it reaches everything the app reaches.
 
@@ -133,7 +133,7 @@ manifest declares.
 
 Community scanner modules compiled to WebAssembly and run in a Wasmtime sandbox
 with a 1 billion instruction fuel budget and a 16 MiB memory cap. Install one
-with `hugin scanner install <name>`, or write your own against the guest SDK.
+with `pwner scanner install <name>`, or write your own against the guest SDK.
 
 ## Community or Pro
 
@@ -150,30 +150,30 @@ includes the offensive and advanced tools:
 - HTTP request smuggling: CL.TE, TE.CL, H2 downgrade, SmuggleHarvester
 - Synaps modules and Lua extensions
 - Encrypted real-time collaboration and multi-project workspaces
-- The full 177-tool MCP surface
+- The full 144-tool MCP surface
 
 Pro time is prepaid, so nothing renews by itself. When it runs out, your data
 stays and Community keeps working. The exact line is on
-[hugin.nu/pricing](https://hugin.nu/pricing).
+[pwner.io/pricing](https://pwner.io/pricing).
 
-## How Hugin compares
+## How PWNER compares
 
-- [Free Burp Suite alternative](https://hugin.nu/compare/burp-suite-alternative):
+- [Free Burp Suite alternative](https://pwner.io/compare/burp-suite-alternative):
   the full comparison, including where Burp is still ahead
-- [Burp Community Edition](https://hugin.nu/compare/burp-community-edition): the
+- [Burp Community Edition](https://pwner.io/compare/burp-community-edition): the
   free tier's scanner and Intruder gaps
-- [OWASP ZAP alternative](https://hugin.nu/compare/owasp-zap-alternative): the
+- [OWASP ZAP alternative](https://pwner.io/compare/owasp-zap-alternative): the
   open-source scanner against the native binary
-- [Caido alternative](https://hugin.nu/compare/caido-alternative): a free proxy
+- [Caido alternative](https://pwner.io/compare/caido-alternative): a free proxy
   with the scanner built in
-- [Free web vulnerability scanner](https://hugin.nu/compare/free-web-vulnerability-scanner):
-  Hugin, ZAP and Burp when the scanner decides
+- [Free web vulnerability scanner](https://pwner.io/compare/free-web-vulnerability-scanner):
+  PWNER, ZAP and Burp when the scanner decides
 
 ## Students
 
 GitHub Student Developer Pack holders get 12 months of Pro. GitHub has already
 verified you, so there is nothing to upload. Claim it at
-[hugin.nu/students](https://hugin.nu/students).
+[pwner.io/students](https://pwner.io/students).
 
 ## Download
 
@@ -184,18 +184,18 @@ verified you, so there is nothing to upload. Claim it at
 | Windows | CLI, x86_64 |
 
 All binaries are Ed25519 signed. Verify at
-[hugin.nu/verify](https://hugin.nu/verify).
+[pwner.io/verify](https://pwner.io/verify).
 
 ## Privacy
 
-Hugin sends no telemetry and no crash reports, and your traffic never leaves
+PWNER sends no telemetry and no crash reports, and your traffic never leaves
 the machine. Accounts are anonymous IDs with no email, no password and no
 recovery, so keep the ID safe. Card payments go through Stripe, crypto through
 BTCPay Server (Bitcoin and Monero), with no KYC.
 
 ## This repository
 
-This is the community hub for Hugin. The application source is not hosted here.
+This is the community hub for PWNER. The application source is not hosted here.
 
 Use it to:
 
@@ -208,22 +208,22 @@ Use it to:
 
 ## Links
 
-- [hugin.nu](https://hugin.nu): website
-- [docs.hugin.nu](https://docs.hugin.nu/docs/): documentation
-- [hugin.nu/about](https://hugin.nu/about): why Hugin exists
-- [X / Twitter](https://x.com/HuginCyber): @HuginCyber
-- [LinkedIn](https://www.linkedin.com/company/hugin-cyber): Hugin Cyber
-- [Dodu Security](https://dodu.se): the studio that builds and maintains Hugin,
+- [pwner.io](https://pwner.io): website
+- [docs.pwner.io](https://docs.pwner.io/): documentation
+- [pwner.io/about](https://pwner.io/about): why PWNER exists
+- [X / Twitter](https://x.com/pwnerio): @pwnerio
+- [LinkedIn](https://www.linkedin.com/company/pwner-cyber): PWNER Cyber
+- [Dodu Security](https://dodu.se): the studio that builds and maintains PWNER,
   and does fixed-fee smart contract and web application audits
 
 ## License
 
 This repository is the community hub. It holds documentation, issue templates,
-discussion templates and scripts, but not the Hugin application source, which is
+discussion templates and scripts, but not the PWNER application source, which is
 not hosted here.
 
-The Hugin application is proprietary software. The Community tier is free to
+The PWNER application is proprietary software. The Community tier is free to
 use; the commercial-use licence is a flat EUR 10/month. See
-[hugin.nu/pricing](https://hugin.nu/pricing) and the terms at
-[hugin.nu/terms](https://hugin.nu/terms). Nothing in this repository grants a
-licence to the Hugin application.
+[pwner.io/pricing](https://pwner.io/pricing) and the terms at
+[pwner.io/terms](https://pwner.io/terms). Nothing in this repository grants a
+licence to the PWNER application.

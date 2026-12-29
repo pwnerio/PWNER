@@ -5,14 +5,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        Describe the workflow that is missing or painful. A concrete hunt beats
-        a feature name.
+        Have an idea for PWNER? We'd love to hear it.
 
   - type: dropdown
     id: area
     attributes:
       label: Area
-      description: Which part of Hugin does this relate to?
+      description: Which part of PWNER does this relate to?
       options:
         - Proxy / Intercept
         - Scanner (Active)
@@ -49,7 +48,7 @@ body:
     attributes:
       label: Proposed Solution
       description: How would you like this to work?
-      placeholder: "How should it work?"
+      placeholder: "It would be great if..."
     validations:
       required: true
 

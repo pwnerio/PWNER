@@ -2,14 +2,14 @@
 # Run this once after cloning to set up GitHub labels
 # Usage: ./scripts/setup-labels.sh
 
-REPO="HuginCyber/Hugin"
+REPO="pwnerio/PWNER"
 
 # Delete default labels
 for label in "documentation" "duplicate" "enhancement" "good first issue" "help wanted" "invalid" "question" "wontfix"; do
     gh label delete "$label" --repo "$REPO" --yes 2>/dev/null
 done
 
-# Create Hugin labels
+# Create PWNER labels
 gh label create "bug"              --repo "$REPO" --color "ed8796" --description "Something isn't working" --force
 gh label create "feature-request"  --repo "$REPO" --color "8aadf4" --description "New feature or improvement" --force
 gh label create "enhancement"      --repo "$REPO" --color "7dc4e4" --description "Improvement to existing feature" --force
